@@ -1,0 +1,354 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: BOOSETests
+  name: BOOSETests
+  href: api/BOOSETests.html
+  commentId: N:BOOSETests
+  fullName: BOOSETests
+  nameWithType: BOOSETests
+- uid: BOOSETests.BOOSE_Test
+  name: BOOSE_Test
+  href: api/BOOSETests.BOOSE_Test.html
+  commentId: T:BOOSETests.BOOSE_Test
+  fullName: BOOSETests.BOOSE_Test
+  nameWithType: BOOSE_Test
+- uid: BOOSETests.BOOSE_Test.DrawToPosition
+  name: DrawToPosition()
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_DrawToPosition
+  commentId: M:BOOSETests.BOOSE_Test.DrawToPosition
+  fullName: BOOSETests.BOOSE_Test.DrawToPosition()
+  nameWithType: BOOSE_Test.DrawToPosition()
+- uid: BOOSETests.BOOSE_Test.DrawToPosition*
+  name: DrawToPosition
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_DrawToPosition_
+  commentId: Overload:BOOSETests.BOOSE_Test.DrawToPosition
+  isSpec: "True"
+  fullName: BOOSETests.BOOSE_Test.DrawToPosition
+  nameWithType: BOOSE_Test.DrawToPosition
+- uid: BOOSETests.BOOSE_Test.MoveToPosition
+  name: MoveToPosition()
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_MoveToPosition
+  commentId: M:BOOSETests.BOOSE_Test.MoveToPosition
+  fullName: BOOSETests.BOOSE_Test.MoveToPosition()
+  nameWithType: BOOSE_Test.MoveToPosition()
+- uid: BOOSETests.BOOSE_Test.MoveToPosition*
+  name: MoveToPosition
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_MoveToPosition_
+  commentId: Overload:BOOSETests.BOOSE_Test.MoveToPosition
+  isSpec: "True"
+  fullName: BOOSETests.BOOSE_Test.MoveToPosition
+  nameWithType: BOOSE_Test.MoveToPosition
+- uid: BOOSETests.BOOSE_Test.MultiLine
+  name: MultiLine()
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_MultiLine
+  commentId: M:BOOSETests.BOOSE_Test.MultiLine
+  fullName: BOOSETests.BOOSE_Test.MultiLine()
+  nameWithType: BOOSE_Test.MultiLine()
+- uid: BOOSETests.BOOSE_Test.MultiLine*
+  name: MultiLine
+  href: api/BOOSETests.BOOSE_Test.html#BOOSETests_BOOSE_Test_MultiLine_
+  commentId: Overload:BOOSETests.BOOSE_Test.MultiLine
+  isSpec: "True"
+  fullName: BOOSETests.BOOSE_Test.MultiLine
+  nameWithType: BOOSE_Test.MultiLine
+- uid: BOOSEapp2
+  name: BOOSEapp2
+  href: api/BOOSEapp2.html
+  commentId: N:BOOSEapp2
+  fullName: BOOSEapp2
+  nameWithType: BOOSEapp2
+- uid: BOOSEapp2.AppCanvas
+  name: AppCanvas
+  href: api/BOOSEapp2.AppCanvas.html
+  commentId: T:BOOSEapp2.AppCanvas
+  fullName: BOOSEapp2.AppCanvas
+  nameWithType: AppCanvas
+- uid: BOOSEapp2.AppCanvas.#ctor(System.Int32,System.Int32)
+  name: AppCanvas(int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas__ctor_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.AppCanvas(int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.New(Integer, Integer)
+  nameWithType: AppCanvas.AppCanvas(int, int)
+  nameWithType.vb: AppCanvas.New(Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.#ctor*
+  name: AppCanvas
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas__ctor_
+  commentId: Overload:BOOSEapp2.AppCanvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp2.AppCanvas.AppCanvas
+  fullName.vb: BOOSEapp2.AppCanvas.New
+  nameWithType: AppCanvas.AppCanvas
+  nameWithType.vb: AppCanvas.New
+- uid: BOOSEapp2.AppCanvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Circle_System_Int32_System_Boolean_
+  commentId: M:BOOSEapp2.AppCanvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: BOOSEapp2.AppCanvas.Circle(int, bool)
+  fullName.vb: BOOSEapp2.AppCanvas.Circle(Integer, Boolean)
+  nameWithType: AppCanvas.Circle(int, bool)
+  nameWithType.vb: AppCanvas.Circle(Integer, Boolean)
+- uid: BOOSEapp2.AppCanvas.Circle*
+  name: Circle
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Circle_
+  commentId: Overload:BOOSEapp2.AppCanvas.Circle
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Circle
+  nameWithType: AppCanvas.Circle
+- uid: BOOSEapp2.AppCanvas.Clear
+  name: Clear()
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Clear
+  commentId: M:BOOSEapp2.AppCanvas.Clear
+  fullName: BOOSEapp2.AppCanvas.Clear()
+  nameWithType: AppCanvas.Clear()
+- uid: BOOSEapp2.AppCanvas.Clear*
+  name: Clear
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Clear_
+  commentId: Overload:BOOSEapp2.AppCanvas.Clear
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Clear
+  nameWithType: AppCanvas.Clear
+- uid: BOOSEapp2.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.DrawTo(int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.DrawTo(Integer, Integer)
+  nameWithType: AppCanvas.DrawTo(int, int)
+  nameWithType.vb: AppCanvas.DrawTo(Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.DrawTo*
+  name: DrawTo
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_DrawTo_
+  commentId: Overload:BOOSEapp2.AppCanvas.DrawTo
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.DrawTo
+  nameWithType: AppCanvas.DrawTo
+- uid: BOOSEapp2.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.MoveTo(int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.MoveTo(Integer, Integer)
+  nameWithType: AppCanvas.MoveTo(int, int)
+  nameWithType.vb: AppCanvas.MoveTo(Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.MoveTo*
+  name: MoveTo
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_MoveTo_
+  commentId: Overload:BOOSEapp2.AppCanvas.MoveTo
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.MoveTo
+  nameWithType: AppCanvas.MoveTo
+- uid: BOOSEapp2.AppCanvas.PenColour
+  name: PenColour
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_PenColour
+  commentId: P:BOOSEapp2.AppCanvas.PenColour
+  fullName: BOOSEapp2.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEapp2.AppCanvas.PenColour*
+  name: PenColour
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_PenColour_
+  commentId: Overload:BOOSEapp2.AppCanvas.PenColour
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEapp2.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:BOOSEapp2.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: BOOSEapp2.AppCanvas.Rect(int, int, bool)
+  fullName.vb: BOOSEapp2.AppCanvas.Rect(Integer, Integer, Boolean)
+  nameWithType: AppCanvas.Rect(int, int, bool)
+  nameWithType.vb: AppCanvas.Rect(Integer, Integer, Boolean)
+- uid: BOOSEapp2.AppCanvas.Rect*
+  name: Rect
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Rect_
+  commentId: Overload:BOOSEapp2.AppCanvas.Rect
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Rect
+  nameWithType: AppCanvas.Rect
+- uid: BOOSEapp2.AppCanvas.Reset
+  name: Reset()
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Reset
+  commentId: M:BOOSEapp2.AppCanvas.Reset
+  fullName: BOOSEapp2.AppCanvas.Reset()
+  nameWithType: AppCanvas.Reset()
+- uid: BOOSEapp2.AppCanvas.Reset*
+  name: Reset
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Reset_
+  commentId: Overload:BOOSEapp2.AppCanvas.Reset
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Reset
+  nameWithType: AppCanvas.Reset
+- uid: BOOSEapp2.AppCanvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Set_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.Set(int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.Set(Integer, Integer)
+  nameWithType: AppCanvas.Set(int, int)
+  nameWithType.vb: AppCanvas.Set(Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.Set*
+  name: Set
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Set_
+  commentId: Overload:BOOSEapp2.AppCanvas.Set
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Set
+  nameWithType: AppCanvas.Set
+- uid: BOOSEapp2.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.SetColour(int, int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.SetColour(Integer, Integer, Integer)
+  nameWithType: AppCanvas.SetColour(int, int, int)
+  nameWithType.vb: AppCanvas.SetColour(Integer, Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.SetColour*
+  name: SetColour
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_SetColour_
+  commentId: Overload:BOOSEapp2.AppCanvas.SetColour
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.SetColour
+  nameWithType: AppCanvas.SetColour
+- uid: BOOSEapp2.AppCanvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Tri_System_Int32_System_Int32_
+  commentId: M:BOOSEapp2.AppCanvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: BOOSEapp2.AppCanvas.Tri(int, int)
+  fullName.vb: BOOSEapp2.AppCanvas.Tri(Integer, Integer)
+  nameWithType: AppCanvas.Tri(int, int)
+  nameWithType.vb: AppCanvas.Tri(Integer, Integer)
+- uid: BOOSEapp2.AppCanvas.Tri*
+  name: Tri
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Tri_
+  commentId: Overload:BOOSEapp2.AppCanvas.Tri
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Tri
+  nameWithType: AppCanvas.Tri
+- uid: BOOSEapp2.AppCanvas.WriteText(System.String)
+  name: WriteText(string)
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_WriteText_System_String_
+  commentId: M:BOOSEapp2.AppCanvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: BOOSEapp2.AppCanvas.WriteText(string)
+  fullName.vb: BOOSEapp2.AppCanvas.WriteText(String)
+  nameWithType: AppCanvas.WriteText(string)
+  nameWithType.vb: AppCanvas.WriteText(String)
+- uid: BOOSEapp2.AppCanvas.WriteText*
+  name: WriteText
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_WriteText_
+  commentId: Overload:BOOSEapp2.AppCanvas.WriteText
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.WriteText
+  nameWithType: AppCanvas.WriteText
+- uid: BOOSEapp2.AppCanvas.Xpos
+  name: Xpos
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Xpos
+  commentId: P:BOOSEapp2.AppCanvas.Xpos
+  fullName: BOOSEapp2.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEapp2.AppCanvas.Xpos*
+  name: Xpos
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Xpos_
+  commentId: Overload:BOOSEapp2.AppCanvas.Xpos
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEapp2.AppCanvas.Ypos
+  name: Ypos
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Ypos
+  commentId: P:BOOSEapp2.AppCanvas.Ypos
+  fullName: BOOSEapp2.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEapp2.AppCanvas.Ypos*
+  name: Ypos
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_Ypos_
+  commentId: Overload:BOOSEapp2.AppCanvas.Ypos
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEapp2.AppCanvas.getBitmap
+  name: getBitmap()
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_getBitmap
+  commentId: M:BOOSEapp2.AppCanvas.getBitmap
+  fullName: BOOSEapp2.AppCanvas.getBitmap()
+  nameWithType: AppCanvas.getBitmap()
+- uid: BOOSEapp2.AppCanvas.getBitmap*
+  name: getBitmap
+  href: api/BOOSEapp2.AppCanvas.html#BOOSEapp2_AppCanvas_getBitmap_
+  commentId: Overload:BOOSEapp2.AppCanvas.getBitmap
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCanvas.getBitmap
+  nameWithType: AppCanvas.getBitmap
+- uid: BOOSEapp2.AppCommandFactory
+  name: AppCommandFactory
+  href: api/BOOSEapp2.AppCommandFactory.html
+  commentId: T:BOOSEapp2.AppCommandFactory
+  fullName: BOOSEapp2.AppCommandFactory
+  nameWithType: AppCommandFactory
+- uid: BOOSEapp2.AppCommandFactory.MakeCommand(System.String)
+  name: MakeCommand(string)
+  href: api/BOOSEapp2.AppCommandFactory.html#BOOSEapp2_AppCommandFactory_MakeCommand_System_String_
+  commentId: M:BOOSEapp2.AppCommandFactory.MakeCommand(System.String)
+  name.vb: MakeCommand(String)
+  fullName: BOOSEapp2.AppCommandFactory.MakeCommand(string)
+  fullName.vb: BOOSEapp2.AppCommandFactory.MakeCommand(String)
+  nameWithType: AppCommandFactory.MakeCommand(string)
+  nameWithType.vb: AppCommandFactory.MakeCommand(String)
+- uid: BOOSEapp2.AppCommandFactory.MakeCommand*
+  name: MakeCommand
+  href: api/BOOSEapp2.AppCommandFactory.html#BOOSEapp2_AppCommandFactory_MakeCommand_
+  commentId: Overload:BOOSEapp2.AppCommandFactory.MakeCommand
+  isSpec: "True"
+  fullName: BOOSEapp2.AppCommandFactory.MakeCommand
+  nameWithType: AppCommandFactory.MakeCommand
+- uid: BOOSEapp2.Form1
+  name: Form1
+  href: api/BOOSEapp2.Form1.html
+  commentId: T:BOOSEapp2.Form1
+  fullName: BOOSEapp2.Form1
+  nameWithType: Form1
+- uid: BOOSEapp2.Form1.#ctor
+  name: Form1()
+  href: api/BOOSEapp2.Form1.html#BOOSEapp2_Form1__ctor
+  commentId: M:BOOSEapp2.Form1.#ctor
+  name.vb: New()
+  fullName: BOOSEapp2.Form1.Form1()
+  fullName.vb: BOOSEapp2.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: BOOSEapp2.Form1.#ctor*
+  name: Form1
+  href: api/BOOSEapp2.Form1.html#BOOSEapp2_Form1__ctor_
+  commentId: Overload:BOOSEapp2.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp2.Form1.Form1
+  fullName.vb: BOOSEapp2.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: BOOSEapp2.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/BOOSEapp2.Form1.html#BOOSEapp2_Form1_Dispose_System_Boolean_
+  commentId: M:BOOSEapp2.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: BOOSEapp2.Form1.Dispose(bool)
+  fullName.vb: BOOSEapp2.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: BOOSEapp2.Form1.Dispose*
+  name: Dispose
+  href: api/BOOSEapp2.Form1.html#BOOSEapp2_Form1_Dispose_
+  commentId: Overload:BOOSEapp2.Form1.Dispose
+  isSpec: "True"
+  fullName: BOOSEapp2.Form1.Dispose
+  nameWithType: Form1.Dispose
